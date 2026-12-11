@@ -23,6 +23,14 @@
 
 <link rel="stylesheet" href="./assets/style.css">
 <script defer src="/_vercel/insights/script.js"></script>
+<style>
+.sticky-dl{display:none}
+@media (max-width:720px){
+  .sticky-dl{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:50;align-items:center;justify-content:center;gap:8px;
+    padding:14px 18px;border-radius:999px;background:#1F1F22;color:#fff;font-weight:600;font-size:16px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  body{padding-bottom:84px}
+}
+</style>
 </head>
 <body>
 
@@ -244,5 +252,6 @@
   </div>
 </footer>
 
+<a class="sticky-dl" href="https://apps.apple.com/no/app/id6806393802" aria-label="Last ned Barnið gratis i App Store">Last ned Barnið gratis i App Store</a>
 </body>
 </html>
